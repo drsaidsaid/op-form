@@ -1,0 +1,215 @@
+/* OP Forms Admin Styles */
+
+.op-form-builder {
+    padding: 10px 0;
+}
+
+.op-questions-list,
+.op-segments-list {
+    margin-bottom: 20px;
+}
+
+.op-question-item,
+.op-segment-item {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 15px;
+    transition: all 0.2s ease;
+}
+
+.op-question-item:hover,
+.op-segment-item:hover {
+    border-color: #999;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.op-question-header,
+.op-segment-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+.op-question-header strong,
+.op-segment-header strong {
+    font-size: 14px;
+    color: #333;
+}
+
+.op-question-header small,
+.op-segment-header small {
+    color: #666;
+    font-weight: normal;
+}
+
+.op-question-controls,
+.op-segment-controls {
+    display: flex;
+    gap: 5px;
+}
+
+.op-question-fields,
+.op-segment-fields {
+    display: none;
+    padding-top: 15px;
+    margin-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+.op-question-fields.expanded,
+.op-segment-fields.expanded {
+    display: block;
+}
+
+.op-field-group {
+    margin-bottom: 15px;
+}
+
+.op-field-group:last-child {
+    margin-bottom: 0;
+}
+
+.op-field-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    font-size: 13px;
+    color: #23282d;
+}
+
+.op-field-group input[type="text"],
+.op-field-group input[type="email"],
+.op-field-group select,
+.op-field-group textarea {
+    width: 100%;
+    max-width: 600px;
+    padding: 6px 8px;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+}
+
+.op-field-group input[type="text"]:focus,
+.op-field-group input[type="email"]:focus,
+.op-field-group select:focus,
+.op-field-group textarea:focus {
+    border-color: #0071a1;
+    outline: none;
+    box-shadow: 0 0 0 1px #0071a1;
+}
+
+.op-field-group .description {
+    display: block;
+    margin-top: 5px;
+    font-size: 12px;
+    color: #666;
+    font-style: italic;
+}
+
+.op-field-group input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+.op-options-list,
+.op-conditions-list {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.op-option-item,
+.op-condition-item {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 8px;
+    align-items: center;
+}
+
+.op-option-item input,
+.op-condition-item select,
+.op-condition-item input {
+    flex: 1;
+}
+
+.op-option-item input:first-child {
+    flex: 1.5;
+}
+
+.op-option-item button,
+.op-condition-item button {
+    flex: 0 0 auto;
+    min-width: 30px;
+    height: 30px;
+    padding: 0;
+    line-height: 1;
+    font-size: 18px;
+}
+
+.op-form-settings .description {
+    display: block;
+    margin-top: 5px;
+    font-size: 12px;
+    color: #666;
+}
+
+#op-segments-wrapper {
+    margin-top: 20px;
+    padding: 20px;
+    background: #f0f0f1;
+    border-radius: 4px;
+}
+
+/* Lead Details */
+.op-lead-details table.widefat {
+    margin-top: 0;
+}
+
+.op-lead-details table.widefat td {
+    padding: 10px;
+}
+
+.op-lead-details table.widefat code {
+    background: #f0f0f1;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+.op-lead-details h4 {
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Responsive */
+@media (max-width: 782px) {
+    .op-question-header,
+    .op-segment-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .op-question-controls,
+    .op-segment-controls {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .op-option-item,
+    .op-condition-item {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .op-option-item input,
+    .op-option-item button,
+    .op-condition-item select,
+    .op-condition-item input,
+    .op-condition-item button {
+        width: 100%;
+    }
+}
